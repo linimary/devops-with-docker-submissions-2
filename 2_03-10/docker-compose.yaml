@@ -1,0 +1,10 @@
+services:
+  backend:
+    image: linimary/backend
+    ports:
+      - 8080:8080
+
+  frontend:
+    image: linimary/frontend
+    ports:
+      - 5001:5001
