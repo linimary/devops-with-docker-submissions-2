@@ -15,8 +15,6 @@ services:
 
   redis:
     image: redis
-    volumes:
-      - redis-data:/data
 
   db:
     image: postgres:18
@@ -26,8 +24,4 @@ services:
       POSTGRES_DB: postgres
     restart: unless-stopped  
     volumes:
-      - database:/var/lib/postgresql    
-
-volumes:
-  redis-data:
-  database:
+      - ./database:/var/lib/postgresql    
