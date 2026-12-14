@@ -2,6 +2,7 @@ services:
   backend:
     image: linimary/backend
     environment:
+      - REQUEST_ORIGIN=http://localhost:8000
       - REDIS_HOST=redis
       - POSTGRES_HOST=db
     restart: unless-stopped
